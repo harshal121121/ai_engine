@@ -1,0 +1,40 @@
+Cyclomatic Complexity:
+
+Cyclomatic Complexity is a software metric used to measure the complexity of a program based on the number of independent execution paths.
+
+Formula:
+Cyclomatic Complexity = Number of decision points + 1
+
+Decision points include:
+- if / else if
+- switch / case
+- for
+- while
+- do-while
+- catch
+- ternary operators
+
+Purpose:
+- Measures code complexity
+- Helps estimate minimum test cases
+- Identifies risky or hard-to-maintain code
+- Improves code quality and maintainability
+
+Complexity Levels:
+1-10   -> Low complexity
+11-20  -> Moderate complexity
+21-50  -> High complexity
+50+    -> Very high complexity
+
+Best Practices:
+- Keep methods small
+- Reduce nested conditions
+- Use modular design
+- Refactor complex logic
+- Follow Single Responsibility Principle (SRP)
+
+Tools:
+- SonarQube
+- PMD
+- Checkstyle
+- JaCoCo

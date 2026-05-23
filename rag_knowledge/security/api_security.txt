@@ -1,0 +1,82 @@
+API Security Rules:
+
+1. Use HTTPS Only
+- Encrypt all API communication using HTTPS/TLS.
+
+2. Implement Authentication
+- Use secure authentication methods like:
+  - JWT
+  - OAuth2
+  - API Keys
+
+3. Enforce Authorization
+- Validate user roles and permissions for every request.
+
+4. Validate Input Data
+- Sanitize and validate all user inputs to prevent injection attacks.
+
+5. Prevent SQL Injection
+- Use prepared statements and parameterized queries.
+
+6. Protect Against XSS
+- Sanitize outputs and restrict malicious scripts.
+
+7. Implement Rate Limiting
+- Restrict excessive API requests to prevent abuse and DDoS attacks.
+
+8. Use Secure HTTP Headers
+- Configure security headers like:
+  - Content-Security-Policy
+  - X-Content-Type-Options
+  - Strict-Transport-Security
+
+9. Avoid Sensitive Data Exposure
+- Do not expose passwords, tokens, or confidential information in responses.
+
+10. Use Token Expiration
+- Set expiration and refresh mechanisms for authentication tokens.
+
+11. Secure API Keys
+- Store API keys securely and never hardcode them in source code.
+
+12. Implement Proper Error Handling
+- Avoid exposing internal system details in error messages.
+
+13. Log and Monitor API Activity
+- Detect suspicious behavior and failed authentication attempts.
+
+14. Protect Against CSRF
+- Use CSRF tokens and secure cookie settings where applicable.
+
+15. Limit Data Exposure
+- Return only necessary fields in API responses.
+
+16. Validate File Uploads
+- Restrict file type, size, and content during uploads.
+
+17. Use Secure Session Management
+- Invalidate sessions and tokens after logout or inactivity.
+
+18. Apply Security Testing
+- Perform vulnerability scanning and penetration testing regularly.
+
+19. Follow Principle of Least Privilege
+- Grant minimum required access to users and services.
+
+20. Keep Dependencies Updated
+- Regularly update frameworks, libraries, and API gateways.
+
+Common Security Standards:
+- OWASP API Security Top 10
+- OAuth2
+- OpenID Connect
+
+Common Java Tools:
+- Spring Security
+- OWASP Dependency-Check
+- SonarQube
+
+Common C++ Tools:
+- OpenSSL
+- Poco Libraries
+- jwt-cpp

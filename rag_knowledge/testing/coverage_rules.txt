@@ -1,0 +1,59 @@
+Code Coverage Rules for Java and C++:
+
+1. Maintain High Test Coverage
+- Ensure important Java and C++ modules are fully tested.
+
+2. Cover All Decision Branches
+- Test all if-else, switch-case, loops, and conditions.
+
+3. Write Unit Tests for Core Logic
+- Focus on business logic, algorithms, and critical functions.
+
+4. Test Exception Handling
+- Validate try-catch blocks and error scenarios.
+
+5. Cover Edge and Boundary Cases
+- Test minimum, maximum, null, empty, and invalid inputs.
+
+6. Avoid Untested Methods
+- Every public method and important private logic should be tested.
+
+7. Maintain Meaningful Coverage
+- High coverage should include quality assertions, not just execution.
+
+8. Use Automated Testing in CI/CD
+- Run tests automatically during builds and deployments.
+
+9. Prevent Regression Bugs
+- Add tests for every bug fix and feature update.
+
+10. Keep Tests Independent
+- Unit tests should not depend on execution order.
+
+11. Monitor Coverage Metrics
+- Track:
+  - Line Coverage
+  - Branch Coverage
+  - Function Coverage
+  - Statement Coverage
+
+12. Exclude Non-Critical Code
+- Ignore generated files, external libraries, and boilerplate code if needed.
+
+Recommended Coverage:
+- Minimum: 70%
+- Good Practice: 80%+
+- Critical Modules: 90%+
+
+Java Testing Tools:
+- JUnit
+- JaCoCo
+- SonarQube
+- Mockito
+
+C++ Testing Tools:
+- Google Test (GTest)
+- gcov
+- lcov
+- CppUTest
+- SonarQube

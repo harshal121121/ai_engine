@@ -1,0 +1,114 @@
+Risk Threshold Rules for Unified Code Coverage Tool:
+
+1. Code Coverage Thresholds
+- Low Risk:
+  - Line Coverage >= 85%
+  - Branch Coverage >= 80%
+
+- Medium Risk:
+  - Line Coverage 70% - 84%
+  - Branch Coverage 60% - 79%
+
+- High Risk:
+  - Line Coverage < 70%
+  - Branch Coverage < 60%
+
+2. Cyclomatic Complexity Thresholds
+- Low Risk:
+  - Complexity 1 - 10
+
+- Medium Risk:
+  - Complexity 11 - 20
+
+- High Risk:
+  - Complexity > 20
+
+3. Code Duplication Thresholds
+- Low Risk:
+  - Duplication < 3%
+
+- Medium Risk:
+  - Duplication 3% - 5%
+
+- High Risk:
+  - Duplication > 5%
+
+4. Security Vulnerability Thresholds
+- Low Risk:
+  - No critical vulnerabilities
+
+- Medium Risk:
+  - Minor or moderate issues present
+
+- High Risk:
+  - Any critical or blocker vulnerability detected
+
+5. Unit Test Results
+- Low Risk:
+  - All tests passed
+
+- Medium Risk:
+  - Small number of non-critical failures
+
+- High Risk:
+  - Critical test failures or major modules failing
+
+6. Integration Testing Thresholds
+- Low Risk:
+  - All APIs and modules integrated successfully
+
+- Medium Risk:
+  - Minor integration issues
+
+- High Risk:
+  - API failures, database failures, or broken module communication
+
+7. Build Stability Thresholds
+- Low Risk:
+  - Stable successful builds
+
+- Medium Risk:
+  - Occasional pipeline warnings
+
+- High Risk:
+  - Frequent build failures or deployment issues
+
+8. Static Analysis Thresholds
+- Low Risk:
+  - No blocker or critical issues
+
+- Medium Risk:
+  - Limited major issues
+
+- High Risk:
+  - Blocker or multiple critical issues detected
+
+9. Authentication & API Security Thresholds
+- Low Risk:
+  - Secure JWT, authentication, and API validation implemented
+
+- Medium Risk:
+  - Minor security misconfigurations
+
+- High Risk:
+  - Missing authentication, insecure APIs, exposed secrets
+
+10. C++ Memory Safety Thresholds
+- Low Risk:
+  - No leaks or invalid memory access
+
+- Medium Risk:
+  - Minor warnings detected
+
+- High Risk:
+  - Memory leaks, dangling pointers, buffer overflows
+
+Quality Gate Decision:
+- PASS:
+  - Only Low Risk findings
+
+- WARNING:
+  - Medium Risk findings present
+
+- FAIL:
+  - Any High Risk issue detected

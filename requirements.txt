@@ -1,0 +1,7 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+psycopg2-binary
+ollama
+python-dotenv

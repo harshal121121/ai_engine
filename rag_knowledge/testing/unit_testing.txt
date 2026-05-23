@@ -1,0 +1,67 @@
+Unit Testing Rules:
+
+1. Test Individual Units
+- Test single functions, methods, or classes independently.
+
+2. Keep Tests Isolated
+- Unit tests should not depend on databases, APIs, or external systems.
+
+3. Write Small and Focused Tests
+- Each test should validate one behavior only.
+
+4. Use Meaningful Test Names
+- Test names should clearly describe the scenario being tested.
+
+5. Follow Arrange-Act-Assert Pattern
+- Arrange test data
+- Act by executing logic
+- Assert expected results
+
+6. Cover Positive and Negative Cases
+- Test valid, invalid, boundary, and edge inputs.
+
+7. Maintain High Code Coverage
+- Cover important logic, branches, and conditions.
+
+8. Avoid Test Dependencies
+- Tests should run independently in any order.
+
+9. Use Mocking for Dependencies
+- Mock external services, databases, and APIs when required.
+
+10. Validate Exception Handling
+- Ensure proper handling of errors and exceptions.
+
+11. Keep Tests Fast
+- Unit tests should execute quickly.
+
+12. Automate Unit Testing
+- Integrate tests into CI/CD pipelines.
+
+13. Refactor Tests Regularly
+- Update tests when application logic changes.
+
+14. Ensure Repeatability
+- Tests should produce consistent results every time.
+
+15. Use Assertions Properly
+- Verify outputs, states, and expected behaviors accurately.
+
+Benefits:
+- Detects bugs early
+- Improves code quality
+- Simplifies debugging
+- Supports safe refactoring
+- Enhances maintainability
+
+Common Java Tools:
+- JUnit
+- Mockito
+- TestNG
+- JaCoCo
+
+Common C++ Tools:
+- Google Test (GTest)
+- CppUTest
+- Boost.Test
+- gcov

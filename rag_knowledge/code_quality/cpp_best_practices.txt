@@ -1,0 +1,70 @@
+C++ Best Practices:
+
+1. Use Meaningful Names
+- Use clear and descriptive variable, function, and class names.
+
+2. Follow Proper Code Formatting
+- Maintain consistent indentation and spacing.
+- Keep code readable and organized.
+
+3. Prefer Modern C++ Features
+- Use C++11/14/17 features like auto, smart pointers, range-based loops, and nullptr.
+
+4. Avoid Global Variables
+- Minimize use of global data to reduce side effects and improve maintainability.
+
+5. Use const Wherever Possible
+- Protect variables and functions from unintended modification.
+
+6. Prefer References Over Pointers
+- Use references when null values are not required.
+
+7. Use Smart Pointers
+- Prefer unique_ptr and shared_ptr instead of raw pointers for memory management.
+
+8. Avoid Memory Leaks
+- Release dynamically allocated memory properly.
+- Follow RAII (Resource Acquisition Is Initialization).
+
+9. Keep Functions Small
+- Functions should perform a single task only.
+
+10. Use Classes and Encapsulation
+- Hide internal implementation details using private members.
+
+11. Handle Exceptions Properly
+- Use try-catch blocks for error handling.
+- Avoid throwing exceptions from destructors.
+
+12. Minimize Code Duplication
+- Reuse code using functions, inheritance, and templates.
+
+13. Use STL Containers
+- Prefer vector, map, set, and other STL containers over raw arrays.
+
+14. Avoid Magic Numbers
+- Use constants or enums instead of hardcoded values.
+
+15. Write Comments and Documentation
+- Document complex logic and APIs clearly.
+
+16. Optimize Only When Necessary
+- Focus on readable and maintainable code before optimization.
+
+17. Use Header Guards
+- Prevent multiple inclusion of header files using #ifndef or #pragma once.
+
+18. Follow SOLID Principles
+- Write modular, scalable, and maintainable object-oriented code.
+
+19. Validate Inputs
+- Always validate user input and external data.
+
+20. Perform Regular Code Reviews and Testing
+- Use unit testing and static analysis tools to improve code quality.
+
+Common Tools:
+- SonarQube
+- Cppcheck
+- Clang-Tidy
+- Valgrind

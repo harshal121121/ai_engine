@@ -1,0 +1,72 @@
+Secure Headers Rules:
+
+1. Use Strict-Transport-Security (HSTS)
+- Force secure HTTPS connections only.
+
+2. Enable Content-Security-Policy (CSP)
+- Restrict loading of unauthorized scripts, styles, and resources.
+
+3. Use X-Content-Type-Options
+- Set:
+  - X-Content-Type-Options: nosniff
+- Prevent MIME-type sniffing attacks.
+
+4. Enable X-Frame-Options
+- Prevent clickjacking attacks.
+- Recommended values:
+  - DENY
+  - SAMEORIGIN
+
+5. Use Referrer-Policy
+- Control referrer information shared with external sites.
+
+6. Configure Permissions-Policy
+- Restrict browser features like camera, microphone, and geolocation.
+
+7. Use Secure Cookies
+- Enable:
+  - Secure
+  - HttpOnly
+  - SameSite
+
+8. Disable Server Information Leakage
+- Hide unnecessary server and framework details from headers.
+
+9. Prevent Cross-Site Scripting (XSS)
+- Use CSP and proper output encoding.
+
+10. Prevent Cross-Site Request Forgery (CSRF)
+- Use SameSite cookies and CSRF tokens.
+
+11. Remove Deprecated Headers
+- Avoid outdated or insecure headers.
+
+12. Validate Cache-Control Headers
+- Prevent caching of sensitive data.
+
+13. Use Proper CORS Configuration
+- Allow only trusted origins and methods.
+
+14. Protect API Responses
+- Apply security headers to APIs as well as web applications.
+
+15. Test Security Headers Regularly
+- Verify headers using security scanners and browser tools.
+
+Recommended Security Headers:
+- Strict-Transport-Security
+- Content-Security-Policy
+- X-Content-Type-Options
+- X-Frame-Options
+- Referrer-Policy
+- Permissions-Policy
+- Cache-Control
+
+Common Java Tools:
+- Spring Security
+- OWASP Secure Headers Project
+
+Common C++ Tools:
+- Crow C++
+- Poco Libraries
+- OpenSSL

@@ -1,0 +1,52 @@
+Code Duplication Rules:
+
+1. Avoid Repeating Code
+- Do not copy-paste the same logic multiple times.
+- Reuse existing functions or modules.
+
+2. Follow DRY Principle
+- DRY (Don't Repeat Yourself) means every piece of logic should exist only once.
+
+3. Create Reusable Functions
+- Move repeated code into functions, methods, or classes.
+
+4. Use Common Utilities
+- Store shared logic in utility/helper files.
+
+5. Reuse Components
+- In frontend development, reuse UI components instead of duplicating code.
+
+6. Use Inheritance and Polymorphism
+- Reuse common behavior through object-oriented programming concepts.
+
+7. Use Templates or Generics
+- Avoid duplicate logic for different data types.
+
+8. Keep Business Logic Centralized
+- Maintain core logic in one place for easier updates and maintenance.
+
+9. Avoid Duplicate Conditions
+- Simplify repeated conditional statements using common methods or constants.
+
+10. Refactor Repeated Code
+- Regularly identify and refactor duplicate blocks.
+
+11. Use Constants Instead of Hardcoded Values
+- Avoid repeating the same literal values throughout the code.
+
+12. Maintain Single Source of Truth
+- Data definitions and configurations should exist in only one location.
+
+Benefits:
+- Easier maintenance
+- Reduced bugs
+- Better readability
+- Faster updates
+- Improved scalability
+
+Common Duplication Detection Tools:
+- SonarQube
+- PMD
+- CPD (Copy Paste Detector)
+- Simian
+- Cppcheck

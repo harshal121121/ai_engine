@@ -1,0 +1,196 @@
+{
+    "report_metadata": {
+        "generated_at": "2026-05-21T08:38:28.523273+00:00",
+        "project_key": "loosely-coupled-key_unified-system-analysis",
+        "overall_status": "Success"
+    },
+    "coverage_summary": {
+        "java_jacoco": "98.18%",
+        "cpp_gcovr": "98.80%",
+        "overall_line_coverage": "98.31%",
+        "overall_branch_coverage": "65.13%"
+    },
+    "individual_language_coverage": {
+        "java": {
+            "overall_lines_covered": "324",
+            "overall_lines_missed": "6",
+            "overall_branches_covered": "38",
+            "overall_branches_missed": "8",
+            "line_coverage_percentage": "98.18%",
+            "branch_coverage_percentage": "82.61%"
+        },
+        "cpp": {
+            "overall_lines_covered": "82",
+            "overall_lines_missed": "1",
+            "overall_branches_covered": "61",
+            "overall_branches_missed": "45",
+            "line_coverage_percentage": "98.80%",
+            "branch_coverage_percentage": "57.55%"
+        }
+    },
+    "sonar_cloud_issues": {
+        "unresolved_issues_count": 16,
+        "all_issues": [
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Remove this using-directive.",
+                "severity": "CRITICAL",
+                "status": "OPEN",
+                "line_start": 3,
+                "line_end": 3
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Pass expensive to copy object \"name\" by reference to const.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 13,
+                "line_end": 13
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Pass expensive to copy object \"type\" by reference to const.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 13,
+                "line_end": 13
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Do not assign data members in a constructor. Initialize member \"accountHolder\" in an initialization list.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 14,
+                "line_end": 14
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Do not assign data members in a constructor. Initialize member \"accountType\" in an initialization list.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 15,
+                "line_end": 15
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Do not assign data members in a constructor. Initialize member \"balance\" in an initialization list.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 16,
+                "line_end": 16
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Do not assign data members in a constructor. Initialize member \"loanAmount\" in an initialization list.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 17,
+                "line_end": 17
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "cpp-project/bank.cpp",
+                "message": "Merge this \"if\" statement with the enclosing one.",
+                "severity": "MAJOR",
+                "status": "OPEN",
+                "line_start": 35,
+                "line_end": 35
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "",
+                "file_name": "java-project/src/main/java/com/demo/StudentGrade.java",
+                "message": "Remove the unnecessary boolean literal.",
+                "severity": "MINOR",
+                "status": "OPEN",
+                "line_start": 7,
+                "line_end": 7
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "BasketServiceImpl.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "67",
+                "line_end": "67"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "SportscenterApplication.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "10",
+                "line_end": "10"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "SportscenterApplication.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "11",
+                "line_end": "11"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "ProductNotFoundException.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "8",
+                "line_end": "8"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "ProductNotFoundException.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "9",
+                "line_end": "9"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "Java_Source",
+                "file_name": "JwtAuthenticationFilter.java",
+                "message": "Execution line completely un-tested (Missed Instructions).",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "57",
+                "line_end": "57"
+            },
+            {
+                "project_name": "loosely-coupled-key_unified-system-analysis",
+                "module": "C++_Source",
+                "file_name": "bank.cpp",
+                "message": "Line uncovered during dynamic binary execution.",
+                "severity": "INFO",
+                "status": "UNCOVERED",
+                "line_start": "41",
+                "line_end": "41"
+            }
+        ]
+    }
+}

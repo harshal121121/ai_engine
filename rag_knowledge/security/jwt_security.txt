@@ -1,0 +1,73 @@
+JWT Security Rules:
+
+1. Use Strong Secret Keys
+- Use long, random, and secure secret keys for signing JWTs.
+
+2. Prefer Asymmetric Algorithms
+- Use RS256 or ES256 instead of weak algorithms like HS256 when possible.
+
+3. Never Store Sensitive Data in JWT
+- Do not store passwords, personal data, or confidential information in token payloads.
+
+4. Set Token Expiration
+- Always use short expiration times with exp claim.
+
+5. Validate JWT Signature
+- Verify token signature before processing requests.
+
+6. Validate Standard Claims
+- Validate:
+  - exp (expiration)
+  - iss (issuer)
+  - aud (audience)
+  - sub (subject)
+
+7. Use HTTPS Only
+- Transmit JWTs only over secure HTTPS connections.
+
+8. Secure Token Storage
+- Store JWTs securely using:
+  - HttpOnly cookies
+  - Secure cookies
+- Avoid insecure local storage when possible.
+
+9. Implement Token Refresh Mechanism
+- Use refresh tokens for session renewal instead of long-lived access tokens.
+
+10. Prevent Token Replay Attacks
+- Use token revocation, rotation, or nonce mechanisms.
+
+11. Avoid Weak Algorithms
+- Never allow "none" algorithm or insecure signing methods.
+
+12. Protect Against XSS and CSRF
+- Use proper input validation and secure cookie settings.
+
+13. Minimize Token Payload
+- Keep JWT payload lightweight and necessary only.
+
+14. Revoke Compromised Tokens
+- Maintain blacklist or token invalidation strategy.
+
+15. Rotate Secrets Regularly
+- Periodically update signing keys and secrets.
+
+16. Validate User Authorization
+- Verify roles and permissions on every protected request.
+
+17. Use Secure Authentication Frameworks
+- Prefer trusted JWT libraries and frameworks.
+
+18. Log Authentication Failures
+- Monitor invalid token usage and suspicious activity.
+
+Common Java Tools:
+- Spring Security JWT
+- jjwt
+- OAuth2
+- Keycloak
+
+Common C++ Tools:
+- jwt-cpp
+- OpenSSL
+- Poco C++ Libraries

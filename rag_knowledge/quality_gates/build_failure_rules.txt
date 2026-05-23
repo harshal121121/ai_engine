@@ -1,0 +1,94 @@
+Build Failure Rules for Unified Code Coverage Tool:
+
+1. Fail Build on Low Code Coverage
+- Fail the build if:
+  - Line Coverage < 80%
+  - Branch Coverage < 75%
+  - Critical Module Coverage < 90%
+
+2. Fail Build on High Cyclomatic Complexity
+- Reject code when:
+  - Method Complexity > 15
+  - Class Complexity exceeds defined threshold
+
+3. Fail Build on Critical Security Vulnerabilities
+- Block builds for:
+  - Hardcoded credentials
+  - SQL Injection risks
+  - JWT misconfiguration
+  - Missing authentication validation
+  - Insecure API endpoints
+
+4. Fail Build on High Severity SonarQube Issues
+- Reject build if:
+  - Critical Bugs > 0
+  - Blocker Issues > 0
+  - Security Hotspots unresolved
+
+5. Fail Build on Code Duplication
+- Reject build when duplication exceeds:
+  - Overall Duplication > 5%
+  - File Duplication > 10%
+
+6. Fail Build on Unit Test Failures
+- Build must fail if any unit test fails.
+
+7. Fail Build on Integration Test Failures
+- Reject build if API or module integration tests fail.
+
+8. Fail Build on Compilation Errors
+- Build must stop on Java or C++ compilation failures.
+
+9. Fail Build on Static Analysis Violations
+- Reject code violating:
+  - Clean code rules
+  - Naming conventions
+  - Memory safety rules
+  - Null safety checks
+
+10. Fail Build on Missing Test Reports
+- JaCoCo, gcov, or coverage reports must be generated successfully.
+
+11. Fail Build on Unreachable or Dead Code
+- Detect and reject excessive dead code.
+
+12. Fail Build on Dependency Vulnerabilities
+- Reject builds with vulnerable libraries or outdated dependencies.
+
+13. Fail Build on Authentication or Authorization Failures
+- APIs without proper authentication or role validation should fail.
+
+14. Fail Build on Missing Secure Headers
+- Security headers must be validated for protected APIs.
+
+15. Fail Build on CI/CD Pipeline Errors
+- Any Jenkins pipeline stage failure must stop deployment.
+
+16. Fail Build on Incomplete Pull Request Validation
+- Mandatory checks:
+  - Code review passed
+  - Tests passed
+  - Coverage thresholds met
+  - SonarQube quality gate passed
+
+17. Fail Build on Memory or Resource Leaks (C++)
+- Detect memory leaks using:
+  - Valgrind
+  - AddressSanitizer
+
+18. Fail Build on Logging of Sensitive Data
+- Reject code exposing:
+  - Passwords
+  - JWT tokens
+  - API keys
+  - Personal user data
+
+Common Tools:
+- Jenkins
+- SonarQube
+- JaCoCo
+- gcov
+- lcov
+- Google Test
+- JUnit
+- Valgrind

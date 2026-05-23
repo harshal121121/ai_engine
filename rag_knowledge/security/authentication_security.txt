@@ -1,0 +1,85 @@
+Authentication Security Rules:
+
+1. Use Strong Password Policies
+- Enforce minimum length, complexity, and password expiration rules.
+
+2. Store Passwords Securely
+- Hash passwords using secure algorithms like:
+  - bcrypt
+  - Argon2
+  - PBKDF2
+
+3. Enable Multi-Factor Authentication (MFA)
+- Add extra verification using OTP, authenticator apps, or biometrics.
+
+4. Use Secure Authentication Protocols
+- Prefer OAuth2, OpenID Connect, or SAML where applicable.
+
+5. Use HTTPS Only
+- Encrypt all authentication communication using HTTPS/TLS.
+
+6. Prevent Brute Force Attacks
+- Implement:
+  - account lockout
+  - rate limiting
+  - CAPTCHA
+
+7. Validate User Sessions
+- Expire inactive sessions automatically.
+
+8. Secure Token Management
+- Use short-lived JWTs or secure session tokens.
+
+9. Avoid Hardcoded Credentials
+- Never store usernames or passwords in source code.
+
+10. Protect Against Credential Stuffing
+- Monitor suspicious login attempts and reused passwords.
+
+11. Use Secure Cookie Settings
+- Enable:
+  - HttpOnly
+  - Secure
+  - SameSite
+
+12. Implement Proper Logout
+- Invalidate sessions and tokens after logout.
+
+13. Validate Input Data
+- Prevent SQL injection and authentication bypass attacks.
+
+14. Limit Authentication Error Details
+- Avoid exposing whether username or password is incorrect.
+
+15. Monitor Authentication Activity
+- Log failed logins and suspicious access attempts.
+
+16. Rotate Secrets and Keys
+- Regularly update authentication secrets and signing keys.
+
+17. Apply Least Privilege Principle
+- Grant minimum required access after authentication.
+
+18. Prevent Session Hijacking
+- Regenerate session IDs after login.
+
+19. Use Trusted Authentication Libraries
+- Avoid custom authentication implementations when possible.
+
+20. Perform Regular Security Testing
+- Conduct vulnerability scanning and penetration testing.
+
+Common Security Standards:
+- OAuth2
+- OpenID Connect
+- OWASP Authentication Guidelines
+
+Common Java Tools:
+- Spring Security
+- Keycloak
+- jjwt
+
+Common C++ Tools:
+- OpenSSL
+- jwt-cpp
+- Poco Libraries

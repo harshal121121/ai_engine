@@ -1,0 +1,63 @@
+Branch Coverage Rules:
+
+1. Cover All Decision Outcomes
+- Test both true and false paths of every condition.
+
+2. Test if-else Statements
+- Ensure all if, else if, and else branches are executed.
+
+3. Cover switch-case Conditions
+- Execute every case and default block.
+
+4. Test Loop Conditions
+- Validate loop execution for:
+  - zero iterations
+  - single iteration
+  - multiple iterations
+
+5. Cover Nested Conditions
+- Test all possible paths in nested if-else structures.
+
+6. Validate Logical Operators
+- Test conditions using:
+  - &&
+  - ||
+  - !
+- Ensure each logical path is covered.
+
+7. Test Exception Branches
+- Cover both normal execution and exception handling paths.
+
+8. Include Boundary and Edge Cases
+- Validate minimum, maximum, null, empty, and invalid inputs.
+
+9. Avoid Uncovered Branches
+- Minimize partially tested conditions.
+
+10. Use Automated Unit Tests
+- Integrate branch coverage checks into CI/CD pipelines.
+
+11. Monitor Branch Coverage Percentage
+- Track branch coverage separately from line coverage.
+
+Recommended Branch Coverage:
+- Minimum: 70%
+- Good Practice: 80%+
+- Critical Modules: 90%+
+
+Benefits:
+- Detects missing logic paths
+- Reduces hidden bugs
+- Improves software reliability
+- Enhances test quality
+
+Common Java Tools:
+- JaCoCo
+- SonarQube
+- JUnit
+
+Common C++ Tools:
+- gcov
+- lcov
+- Google Test (GTest)
+- SonarQube

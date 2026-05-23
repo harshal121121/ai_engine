@@ -1,0 +1,69 @@
+Clean Code Principles:
+
+1. Write Readable Code
+- Code should be easy to understand and maintain.
+
+2. Use Meaningful Names
+- Use clear and descriptive names for variables, methods, and classes.
+
+3. Keep Functions Small
+- Functions should perform only one task.
+
+4. Follow Single Responsibility Principle (SRP)
+- Each class or method should have one responsibility only.
+
+5. Avoid Code Duplication
+- Follow DRY (Don't Repeat Yourself) principle.
+
+6. Keep Code Simple
+- Avoid unnecessary complexity and over-engineering.
+
+7. Use Proper Formatting
+- Maintain consistent indentation, spacing, and structure.
+
+8. Write Self-Documenting Code
+- Code should explain itself through meaningful naming and structure.
+
+9. Minimize Comments
+- Use comments only when necessary to explain complex logic.
+
+10. Handle Errors Properly
+- Use proper exception handling and meaningful error messages.
+
+11. Avoid Deep Nesting
+- Reduce nested loops and conditions for better readability.
+
+12. Use Constants Instead of Magic Numbers
+- Replace hardcoded values with named constants.
+
+13. Write Modular Code
+- Divide code into reusable and independent modules.
+
+14. Maintain Consistent Coding Standards
+- Follow standard naming and coding conventions.
+
+15. Refactor Regularly
+- Continuously improve code structure and readability.
+
+16. Write Testable Code
+- Design code that can be easily unit tested.
+
+17. Use Encapsulation
+- Hide internal implementation details where possible.
+
+18. Keep Dependencies Minimal
+- Reduce unnecessary coupling between modules.
+
+Benefits:
+- Better readability
+- Easier maintenance
+- Reduced bugs
+- Improved scalability
+- Faster debugging and testing
+
+Common Tools:
+- SonarQube
+- PMD
+- Checkstyle
+- ESLint
+- Prettier

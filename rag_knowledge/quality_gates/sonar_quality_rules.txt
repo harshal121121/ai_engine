@@ -1,0 +1,94 @@
+Sonar Quality Gate Rules for Unified Code Coverage Tool:
+
+1. Code Coverage Rules
+- Line Coverage >= 80%
+- Branch Coverage >= 75%
+- Critical Modules Coverage >= 90%
+
+2. Unit Test Rules
+- All unit tests must pass successfully.
+- No failed critical test cases allowed.
+
+3. Integration Test Rules
+- All integration and API tests must pass.
+
+4. Code Duplication Rules
+- Overall duplication <= 5%
+- File duplication <= 10%
+
+5. Cyclomatic Complexity Rules
+- Method Complexity <= 15
+- High complexity methods must be refactored.
+
+6. Bug Rules
+- Blocker Bugs = 0
+- Critical Bugs = 0
+- Major Bugs within acceptable threshold only.
+
+7. Vulnerability Rules
+- Critical Vulnerabilities = 0
+- High Severity Security Issues = 0
+
+8. Security Hotspot Rules
+- All security hotspots must be reviewed.
+- No unresolved critical hotspots allowed.
+
+9. Code Smell Rules
+- Minimize maintainability issues and technical debt.
+
+10. Authentication Security Rules
+- No hardcoded credentials.
+- JWT validation must be implemented.
+- Secure authentication checks required.
+
+11. API Security Rules
+- Input validation mandatory.
+- Secure headers required.
+- Sensitive data exposure prohibited.
+
+12. Static Analysis Rules
+- No blocker static analysis violations.
+- Memory safety issues prohibited in C++ code.
+
+13. Build Stability Rules
+- Jenkins pipeline stages must pass successfully.
+- Coverage reports must generate successfully.
+
+14. Dependency Security Rules
+- No known vulnerable dependencies allowed.
+
+15. Logging Rules
+- Sensitive data such as:
+  - passwords
+  - JWT tokens
+  - API keys
+  must not appear in logs.
+
+16. Maintainability Rating
+- Maintainability Rating:
+  - A or B only
+
+17. Reliability Rating
+- Reliability Rating:
+  - A only
+
+18. Security Rating
+- Security Rating:
+  - A only
+
+Quality Gate Decision:
+- PASS:
+  - All thresholds satisfied
+
+- WARNING:
+  - Minor maintainability issues detected
+
+- FAIL:
+  - Any blocker, critical issue, or threshold violation detected
+
+Common Tools:
+- SonarQube
+- SonarCloud
+- JaCoCo
+- gcov
+- Jenkins

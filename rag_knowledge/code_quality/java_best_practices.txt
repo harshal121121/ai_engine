@@ -1,0 +1,71 @@
+Java Best Practices:
+
+1. Use Meaningful Naming Conventions
+- Use clear and descriptive names for classes, methods, and variables.
+- Follow camelCase and PascalCase standards.
+
+2. Follow Object-Oriented Principles
+- Use encapsulation, inheritance, polymorphism, and abstraction properly.
+
+3. Keep Classes and Methods Small
+- Each class and method should have a single responsibility.
+
+4. Use Access Modifiers Correctly
+- Restrict unnecessary access using private, protected, and public.
+
+5. Prefer Interfaces Over Concrete Implementations
+- Program to interfaces for flexibility and maintainability.
+
+6. Use final and const-like Practices
+- Mark variables, methods, and classes final when modification is not required.
+
+7. Avoid Duplicate Code
+- Follow DRY (Don't Repeat Yourself) principle.
+
+8. Handle Exceptions Properly
+- Use try-catch-finally appropriately.
+- Do not catch generic Exception unnecessarily.
+
+9. Use Collections Framework
+- Prefer ArrayList, HashMap, Set, etc. over arrays where suitable.
+
+10. Close Resources Properly
+- Use try-with-resources for files, streams, and database connections.
+
+11. Avoid NullPointerException
+- Validate null values and use Optional where appropriate.
+
+12. Use StringBuilder for String Manipulation
+- Prefer StringBuilder instead of repeated String concatenation in loops.
+
+13. Follow SOLID Principles
+- Write modular, scalable, and maintainable code.
+
+14. Write Unit Tests
+- Test code regularly using frameworks like JUnit.
+
+15. Use Logging Instead of System.out.println
+- Use logging frameworks for debugging and monitoring.
+
+16. Minimize Complexity
+- Reduce nested conditions and large methods.
+
+17. Use Constants Instead of Magic Numbers
+- Store fixed values in static final constants.
+
+18. Maintain Proper Documentation
+- Use comments and JavaDoc for important methods and APIs.
+
+19. Optimize Performance Carefully
+- Focus on readability first, then optimize when needed.
+
+20. Follow Secure Coding Practices
+- Validate inputs and avoid hardcoded credentials.
+
+Common Tools:
+- SonarQube
+- PMD
+- Checkstyle
+- SpotBugs
+- JaCoCo
+- JUnit
